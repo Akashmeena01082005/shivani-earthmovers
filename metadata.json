@@ -1,0 +1,6 @@
+{
+  "name": "Shivani Earthmovers",
+  "description": "Premium Motor Grader and heavy machinery rental services for road work, land leveling, and construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
